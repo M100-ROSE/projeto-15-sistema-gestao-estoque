@@ -1,0 +1,11 @@
+bin
+obj
+data
+tests
+.vs
+.vscode
+.git
+*.user
+*.log
+README.md
+backend.http

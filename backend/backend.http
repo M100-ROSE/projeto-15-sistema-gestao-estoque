@@ -1,0 +1,58 @@
+@backend_HostAddress = http://localhost:5000
+
+### Health
+GET {{backend_HostAddress}}/api/health
+Accept: application/json
+
+### Listar produtos (filtros opcionais: categoria, busca)
+GET {{backend_HostAddress}}/api/produtos
+Accept: application/json
+
+### Criar produto
+POST {{backend_HostAddress}}/api/produtos
+Content-Type: application/json
+
+{
+  "nome": "Headset Gamer",
+  "sku": "HS-GAM-008",
+  "categoria": "Informática",
+  "preco": 199.9,
+  "quantidade": 6,
+  "estoqueMinimo": 3
+}
+
+### Detalhar produto
+GET {{backend_HostAddress}}/api/produtos/1
+Accept: application/json
+
+### Movimentação de entrada
+POST {{backend_HostAddress}}/api/produtos/2/movimentacoes
+Content-Type: application/json
+
+{
+  "tipo": "entrada",
+  "quantidade": 10,
+  "motivo": "Reposição do fornecedor"
+}
+
+### Movimentação de saída
+POST {{backend_HostAddress}}/api/produtos/2/movimentacoes
+Content-Type: application/json
+
+{
+  "tipo": "saida",
+  "quantidade": 3,
+  "motivo": "Venda balcão"
+}
+
+### Listar movimentações
+GET {{backend_HostAddress}}/api/movimentacoes
+Accept: application/json
+
+### Alertas de estoque mínimo
+GET {{backend_HostAddress}}/api/alertas
+Accept: application/json
+
+### Categorias
+GET {{backend_HostAddress}}/api/categorias
+Accept: application/json

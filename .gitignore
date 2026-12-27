@@ -1,0 +1,69 @@
+# Node.js / Next.js / Vite
+node_modules/
+dist/
+dist-ssr/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Ambiente e segredos
+.env
+.env.*
+!.env.example
+*.local
+
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+.vs/
+appsettings.Local.json
+
+# PHP / Laravel
+vendor/
+/vendor/
+storage/logs/*.log
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*.php
+*.sqlite
+*.sqlite-journal
+.phpunit.result.cache
+.phpunit.cache/
+public/hot
+public/storage
+
+# Python e caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Dados locais (persistência em JSON)
+data/
+backend/data/
+frontend/data/
+**/data/*.json
+
+# Logs
+*.log
+
+# Editor e sistema operacional
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
